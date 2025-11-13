@@ -1,0 +1,419 @@
+data_GMX
+#
+_chem_comp.id GMX
+_chem_comp.name 2-amino-9-(6-deoxy-5-O-phosphono-beta-D-allofuranosyl)-3,9-dihydro-6H-purin-6-one
+_chem_comp.type "RNA linking"
+_chem_comp.pdbx_type ATOMN
+_chem_comp.formula "C11 H16 N5 O8 P"
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 2020-01-06
+_chem_comp.pdbx_modified_date 2020-11-13
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 377.247
+_chem_comp.one_letter_code ?
+_chem_comp.three_letter_code GMX
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code 6VEM
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site RCSB
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+GMX OP2 O1 O 0 1 N N N N N N 17.465 -10.915 -16.989 -6.262 -0.798 0.229 OP2 GMX 1
+GMX P P1 P 0 1 N N N N N N 16.700 -9.981 -17.996 -4.981 0.148 0.466 P GMX 2
+GMX OP1 O2 O 0 1 N N N N N N 16.851 -10.194 -19.576 -4.205 -0.323 1.796 OP1 GMX 3
+GMX "O5'" O3 O 0 1 N N N N N N 17.080 -8.456 -17.714 -3.992 0.038 -0.800 "O5'" GMX 4
+GMX "C5'" C1 C 0 1 N N R N N N 16.395 -7.360 -18.301 -2.815 0.836 -0.940 "C5'" GMX 5
+GMX "C6'" C2 C 0 1 N N N N N N 16.747 -7.194 -19.780 -2.917 1.675 -2.215 "C5''" GMX 6
+GMX "C4'" C3 C 0 1 N N S N N N 16.708 -6.109 -17.528 -1.588 -0.074 -1.024 "C4'" GMX 7
+GMX "O4'" O4 O 0 1 N N N N N N 16.128 -6.169 -16.213 -0.378 0.715 -1.057 "O4'" GMX 8
+GMX "C1'" C4 C 0 1 N N R N N N 17.012 -5.490 -15.306 0.673 -0.184 -0.641 "C1'" GMX 9
+GMX "C2'" C5 C 0 1 N N R N N N 18.132 -4.886 -16.144 0.056 -1.005 0.513 "C2'" GMX 10
+GMX "O2'" O5 O 0 1 N N N N N N 17.658 -3.632 -16.668 0.510 -2.359 0.462 "O2'" GMX 11
+GMX "C3'" C6 C 0 1 N N S N N N 18.202 -5.880 -17.296 -1.465 -0.932 0.255 "C3'" GMX 12
+GMX "O3'" O6 O 0 1 N N N N N N 18.867 -5.356 -18.489 -2.000 -2.238 0.035 "O3'" GMX 13
+GMX N9 N1 N 0 1 Y N N N N N 17.573 -6.499 -14.351 1.832 0.574 -0.164 N9 GMX 14
+GMX C8 C7 C 0 1 Y N N N N N 17.491 -7.857 -14.417 1.818 1.848 0.323 C8 GMX 15
+GMX N7 N2 N 0 1 Y N N N N N 18.091 -8.408 -13.340 3.027 2.202 0.652 N7 GMX 16
+GMX C5 C8 C 0 1 Y N N N N N 18.553 -7.345 -12.568 3.875 1.179 0.395 C5 GMX 17
+GMX C6 C9 C 0 1 N N N N N N 19.223 -7.231 -11.345 5.319 0.978 0.549 C6 GMX 18
+GMX O6 O7 O 0 1 N N N N N N 19.542 -8.235 -10.684 6.027 1.863 1.003 O6 GMX 19
+GMX N1 N3 N 0 1 N N N N N N 19.581 -6.009 -10.863 5.846 -0.200 0.181 N1 GMX 20
+GMX C2 C10 C 0 1 N N N N N N 19.271 -4.884 -11.551 5.095 -1.163 -0.309 C2 GMX 21
+GMX N2 N4 N 0 1 N N N N N N 19.615 -3.665 -11.053 5.689 -2.344 -0.668 N2 GMX 22
+GMX N3 N5 N 0 1 N N N N N N 18.608 -4.948 -12.739 3.753 -1.031 -0.473 N3 GMX 23
+GMX C4 C11 C 0 1 Y N N N N N 18.233 -6.160 -13.228 3.119 0.133 -0.121 C4 GMX 24
+GMX H1 H1 H 0 1 N N N N N N 16.843 -11.318 -16.395 -6.903 -0.781 0.953 H1 GMX 25
+GMX H2 H2 H 0 1 N N N N N N 15.992 -10.313 -19.963 -3.885 -1.234 1.763 H2 GMX 26
+GMX H3 H3 H 0 1 N N N N N N 15.311 -7.537 -18.234 -2.719 1.496 -0.078 H3 GMX 27
+GMX H4 H4 H 0 1 N N N N N N 16.196 -6.337 -20.194 -3.791 2.323 -2.155 H4 GMX 28
+GMX H5 H5 H 0 1 N N N N N N 17.828 -7.019 -19.882 -2.019 2.284 -2.322 H5 GMX 29
+GMX H6 H6 H 0 1 N N N N N N 16.470 -8.107 -20.327 -3.012 1.015 -3.077 H6 GMX 30
+GMX H7 H7 H 0 1 N N N N N N 16.303 -5.244 -18.073 -1.650 -0.713 -1.905 H7 GMX 31
+GMX H8 H8 H 0 1 N N N N N N 16.485 -4.696 -14.756 0.961 -0.839 -1.464 H8 GMX 32
+GMX H9 H9 H 0 1 N N N N N N 19.080 -4.811 -15.592 0.303 -0.557 1.475 H9 GMX 33
+GMX H10 H10 H 0 1 N N N N N N 17.606 -2.994 -15.966 0.154 -2.921 1.164 H10 GMX 34
+GMX H11 H11 H 0 1 N N N N N N 18.677 -6.813 -16.960 -1.971 -0.447 1.090 H11 GMX 35
+GMX H12 H12 H 0 1 N N N N N N 19.790 -5.227 -18.307 -1.949 -2.819 0.806 H12 GMX 36
+GMX H13 H13 H 0 1 N N N N N N 17.016 -8.411 -15.213 0.939 2.468 0.420 H13 GMX 37
+GMX H14 H14 H 0 1 N N N N N N 20.097 -3.600 -10.179 6.646 -2.458 -0.559 H14 GMX 38
+GMX H15 H15 H 0 1 N N N N N N 19.386 -2.835 -11.561 5.153 -3.066 -1.031 H15 GMX 39
+GMX H16 H16 H 0 1 N N N N N N 18.399 -4.112 -13.246 3.238 -1.767 -0.838 H16 GMX 40
+GMX OP3 OP3 O 0 1 N Y N N N N 15.161 -10.048 -17.656 -5.425 1.551 0.624 OP3 GMX 41
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+GMX "C6'" "C5'" SING N N 1
+GMX OP1 P SING N N 2
+GMX "O3'" "C3'" SING N N 3
+GMX "C5'" "O5'" SING N N 4
+GMX "C5'" "C4'" SING N N 5
+GMX P "O5'" SING N N 6
+GMX P OP2 SING N N 7
+GMX "C4'" "C3'" SING N N 8
+GMX "C4'" "O4'" SING N N 9
+GMX "C3'" "C2'" SING N N 10
+GMX "O2'" "C2'" SING N N 11
+GMX "O4'" "C1'" SING N N 12
+GMX "C2'" "C1'" SING N N 13
+GMX "C1'" N9 SING N N 14
+GMX C8 N9 SING Y N 15
+GMX C8 N7 DOUB Y N 16
+GMX N9 C4 SING Y N 17
+GMX N7 C5 SING Y N 18
+GMX C4 N3 SING N N 19
+GMX C4 C5 DOUB Y N 20
+GMX N3 C2 SING N N 21
+GMX C5 C6 SING N N 22
+GMX C2 N2 SING N N 23
+GMX C2 N1 DOUB N N 24
+GMX C6 N1 SING N N 25
+GMX C6 O6 DOUB N N 26
+GMX OP2 H1 SING N N 27
+GMX OP1 H2 SING N N 28
+GMX "C5'" H3 SING N N 29
+GMX "C6'" H4 SING N N 30
+GMX "C6'" H5 SING N N 31
+GMX "C6'" H6 SING N N 32
+GMX "C4'" H7 SING N N 33
+GMX "C1'" H8 SING N N 34
+GMX "C2'" H9 SING N N 35
+GMX "O2'" H10 SING N N 36
+GMX "C3'" H11 SING N N 37
+GMX "O3'" H12 SING N N 38
+GMX C8 H13 SING N N 39
+GMX N2 H14 SING N N 40
+GMX N2 H15 SING N N 41
+GMX N3 H16 SING N N 42
+GMX P OP3 DOUB N N 43
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+GMX SMILES ACDLabs 12.01 OP(OC(C1C(C(C(O1)n2c3c(nc2)C(N=C(N)N3)=O)O)O)C)(=O)O
+GMX InChI InChI 1.03 InChI=1S/C11H16N5O8P/c1-3(24-25(20,21)22)7-5(17)6(18)10(23-7)16-2-13-4-8(16)14-11(12)15-9(4)19/h2-3,5-7,10,17-18H,1H3,(H2,20,21,22)(H3,12,14,15,19)/t3-,5+,6-,7-,10-/m1/s1
+GMX InChIKey InChI 1.03 QYBUIBIHUIWDID-KPCPHYELSA-N
+GMX SMILES_CANONICAL CACTVS 3.385 C[C@@H](O[P](O)(O)=O)[C@H]1O[C@H]([C@H](O)[C@@H]1O)n2cnc3C(=O)N=C(N)Nc23
+GMX SMILES CACTVS 3.385 C[CH](O[P](O)(O)=O)[CH]1O[CH]([CH](O)[CH]1O)n2cnc3C(=O)N=C(N)Nc23
+GMX SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 C[C@H]([C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2NC(=NC3=O)N)O)O)OP(=O)(O)O
+GMX SMILES "OpenEye OEToolkits" 2.0.7 CC(C1C(C(C(O1)n2cnc3c2NC(=NC3=O)N)O)O)OP(=O)(O)O
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+GMX "SYSTEMATIC NAME" ACDLabs 12.01 2-amino-9-(6-deoxy-5-O-phosphono-beta-D-allofuranosyl)-3,9-dihydro-6H-purin-6-one
+GMX "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "[(1~{R})-1-[(2~{S},3~{S},4~{R},5~{R})-5-(2-azanyl-6-oxidanylidene-3~{H}-purin-9-yl)-3,4-bis(oxidanyl)oxolan-2-yl]ethyl] dihydrogen phosphate"
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+GMX 'Create component' 2020-01-06 RCSB
+GMX 'Initial release' 2020-11-18 RCSB
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+GMX OP2 O 11.103 5.416 1
+GMX P P 9.676 4.955 2
+GMX OP1 O 9.214 6.383 3
+GMX "O5'" O 10.136 3.528 4
+GMX "C5'" C 9.131 2.415 5
+GMX "C6'" C 7.664 2.729 6
+GMX "C4'" C 9.592 0.987 7
+GMX "O4'" O 8.708 -0.225 8
+GMX "C1'" C 9.588 -1.440 9
+GMX "C2'" C 11.015 -0.979 10
+GMX "O2'" O 12.227 -1.862 11
+GMX "C3'" C 11.018 0.521 12
+GMX "O3'" O 12.233 1.401 13
+GMX N9 N 9.122 -2.865 14
+GMX C8 C 9.997 -4.072 15
+GMX N7 N 9.122 -5.280 16
+GMX C5 C 7.702 -4.822 17
+GMX C6 C 6.404 -5.572 18
+GMX O6 O 6.404 -7.072 19
+GMX N1 N 5.104 -4.822 20
+GMX C2 C 5.104 -3.322 21
+GMX N2 N 3.805 -2.572 22
+GMX N3 N 6.404 -2.572 23
+GMX C4 C 7.702 -3.322 24
+GMX OP3 O 8.248 4.494 25
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+GMX "C5'" "C6'" SINGLE BEGINWEDGE 1
+GMX OP1 P SINGLE NONE 2
+GMX "C3'" "O3'" SINGLE BEGINWEDGE 3
+GMX "C5'" "O5'" SINGLE NONE 4
+GMX "C5'" "C4'" SINGLE NONE 5
+GMX P "O5'" SINGLE NONE 6
+GMX P OP2 SINGLE NONE 7
+GMX "C4'" "C3'" SINGLE NONE 8
+GMX "C4'" "O4'" SINGLE BEGINDASH 9
+GMX "C3'" "C2'" SINGLE NONE 10
+GMX "C2'" "O2'" SINGLE BEGINWEDGE 11
+GMX "O4'" "C1'" SINGLE NONE 12
+GMX "C2'" "C1'" SINGLE NONE 13
+GMX "C1'" N9 SINGLE BEGINDASH 14
+GMX C8 N9 SINGLE NONE 15
+GMX C8 N7 DOUBLE NONE 16
+GMX N9 C4 SINGLE NONE 17
+GMX N7 C5 SINGLE NONE 18
+GMX C4 N3 SINGLE NONE 19
+GMX C4 C5 DOUBLE NONE 20
+GMX N3 C2 SINGLE NONE 21
+GMX C5 C6 SINGLE NONE 22
+GMX C2 N2 SINGLE NONE 23
+GMX C2 N1 DOUBLE NONE 24
+GMX C6 N1 SINGLE NONE 25
+GMX C6 O6 DOUBLE NONE 26
+GMX P OP3 DOUBLE NONE 27
+#
+loop_
+_pdbe_chem_comp_substructure.comp_id
+_pdbe_chem_comp_substructure.substructure_name
+_pdbe_chem_comp_substructure.id
+_pdbe_chem_comp_substructure.substructure_type
+_pdbe_chem_comp_substructure.substructure_smiles
+_pdbe_chem_comp_substructure.substructure_inchis
+_pdbe_chem_comp_substructure.substructure_inchikeys
+GMX MurckoScaffold S1 scaffold 'O=c1nc[nH]c2c1ncn2[C@H]1CCCO1' InChI=1S/C9H10N4O2/c14-9-7-8(10-4-11-9)13(5-12-7)6-2-1-3-15-6/h4-6H,1-3H2,(H,10,11,14)/t6-/m1/s1 JBXHFRZBULGPSC-ZCFIWIBFSA-N
+GMX imidazole F1 fragment 'c1c[nH]cn1' InChI=1S/C3H4N2/c1-2-5-3-4-1/h1-3H,(H,4,5) RAXXELZNTBOGNW-UHFFFAOYSA-N
+GMX phosphate F2 fragment O=P(O)(O)O InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4) NBIIXXVUZAFLBC-UHFFFAOYSA-N
+GMX purine F3 fragment 'c1ncc2[nH]cnc2n1' InChI=1S/C5H4N4/c1-4-5(8-2-6-1)9-3-7-4/h1-3H,(H,6,7,8,9) KDCGOANMDULRCW-UHFFFAOYSA-N
+GMX pyrimidine F4 fragment c1cncnc1 InChI=1S/C4H4N2/c1-2-5-4-6-3-1/h1-4H CZPWVGJYEJSRLH-UHFFFAOYSA-N
+GMX ribose F5 fragment OCC1OCC(O)C1O InChI=1S/C5H10O4/c6-1-4-5(8)3(7)2-9-4/h3-8H,1-2H2 KZVAAIRBJJYZOW-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+GMX "C4'" S1 1
+GMX "O4'" S1 1
+GMX "C1'" S1 1
+GMX "C2'" S1 1
+GMX "C3'" S1 1
+GMX N9 S1 1
+GMX C8 S1 1
+GMX N7 S1 1
+GMX C5 S1 1
+GMX C6 S1 1
+GMX O6 S1 1
+GMX N1 S1 1
+GMX C2 S1 1
+GMX N3 S1 1
+GMX C4 S1 1
+GMX C5 F1 1
+GMX C4 F1 1
+GMX N9 F1 1
+GMX C8 F1 1
+GMX N7 F1 1
+GMX OP2 F2 1
+GMX P F2 1
+GMX H1 F2 1
+GMX OP1 F2 1
+GMX "O5'" F2 1
+GMX N7 F3 1
+GMX C8 F3 1
+GMX N9 F3 1
+GMX C4 F3 1
+GMX C5 F3 1
+GMX C6 F3 1
+GMX N1 F3 1
+GMX C2 F3 1
+GMX N3 F3 1
+GMX C5 F4 1
+GMX C4 F4 1
+GMX N3 F4 1
+GMX C2 F4 1
+GMX N1 F4 1
+GMX C6 F4 1
+GMX "C2'" F5 1
+GMX "C3'" F5 1
+GMX "C4'" F5 1
+GMX "O4'" F5 1
+GMX "C1'" F5 1
+GMX "C5'" F5 1
+GMX "O5'" F5 1
+GMX "O3'" F5 1
+GMX "O2'" F5 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id GMX
+_pdbe_chem_comp_rdkit_properties.exactmw 377.074
+_pdbe_chem_comp_rdkit_properties.amw 377.250
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 13
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 7
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 10
+_pdbe_chem_comp_rdkit_properties.NumHBD 6
+_pdbe_chem_comp_rdkit_properties.NumHBA 12
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 25
+_pdbe_chem_comp_rdkit_properties.NumAtoms 41
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 14
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.545
+_pdbe_chem_comp_rdkit_properties.NumRings 3
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 2
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 1
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 1
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 3
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 2
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 1
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 1
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 5
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 161.830
+_pdbe_chem_comp_rdkit_properties.tpsa 206.040
+_pdbe_chem_comp_rdkit_properties.CrippenClogP -2.090
+_pdbe_chem_comp_rdkit_properties.CrippenMR 78.154
+_pdbe_chem_comp_rdkit_properties.chi0v 12.344
+_pdbe_chem_comp_rdkit_properties.chi1v 7.402
+_pdbe_chem_comp_rdkit_properties.chi2v 3.119
+_pdbe_chem_comp_rdkit_properties.chi3v 3.119
+_pdbe_chem_comp_rdkit_properties.chi4v 2.101
+_pdbe_chem_comp_rdkit_properties.chi0n 27.449
+_pdbe_chem_comp_rdkit_properties.chi1n 13.416
+_pdbe_chem_comp_rdkit_properties.chi2n 2.713
+_pdbe_chem_comp_rdkit_properties.chi3n 2.713
+_pdbe_chem_comp_rdkit_properties.chi4n 1.794
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -1.860
+_pdbe_chem_comp_rdkit_properties.kappa1 6.702
+_pdbe_chem_comp_rdkit_properties.kappa2 6.141
+_pdbe_chem_comp_rdkit_properties.kappa3 3.303
+_pdbe_chem_comp_rdkit_properties.Phi 1.646
+#
+_pdbe_chem_comp_external_mappings.comp_id GMX
+_pdbe_chem_comp_external_mappings.source UniChem
+_pdbe_chem_comp_external_mappings.resource PubChem
+_pdbe_chem_comp_external_mappings.resource_id 155804439
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+GMX OP2 3.939 2.143 1.170 ETKDGv3 1
+GMX P 3.782 1.212 -0.236 ETKDGv3 2
+GMX OP1 2.647 1.932 -1.265 ETKDGv3 3
+GMX "O5'" 3.281 -0.373 0.159 ETKDGv3 4
+GMX "C5'" 2.042 -0.339 0.844 ETKDGv3 5
+GMX "C6'" 2.295 -0.640 2.325 ETKDGv3 6
+GMX "C4'" 1.104 -1.403 0.234 ETKDGv3 7
+GMX "O4'" -0.131 -1.414 0.915 ETKDGv3 8
+GMX "C1'" -1.077 -1.957 0.022 ETKDGv3 9
+GMX "C2'" -0.568 -1.776 -1.417 ETKDGv3 10
+GMX "O2'" -0.517 -3.007 -2.102 ETKDGv3 11
+GMX "C3'" 0.802 -1.145 -1.240 ETKDGv3 12
+GMX "O3'" 1.763 -1.739 -2.077 ETKDGv3 13
+GMX N9 -2.374 -1.307 0.212 ETKDGv3 14
+GMX C8 -3.646 -1.894 -0.094 ETKDGv3 15
+GMX N7 -4.592 -1.024 -0.301 ETKDGv3 16
+GMX C5 -3.947 0.234 -0.145 ETKDGv3 17
+GMX C6 -4.469 1.566 -0.442 ETKDGv3 18
+GMX O6 -5.680 1.744 -0.735 ETKDGv3 19
+GMX N1 -3.551 2.673 -0.402 ETKDGv3 20
+GMX C2 -2.282 2.500 -0.129 ETKDGv3 21
+GMX N2 -1.403 3.623 -0.107 ETKDGv3 22
+GMX N3 -1.768 1.178 0.142 ETKDGv3 23
+GMX C4 -2.682 0.076 0.131 ETKDGv3 24
+GMX H1 4.667 1.708 1.681 ETKDGv3 25
+GMX H2 2.943 2.874 -1.349 ETKDGv3 26
+GMX H3 1.516 0.643 0.788 ETKDGv3 27
+GMX H4 1.345 -0.608 2.899 ETKDGv3 28
+GMX H5 2.980 0.120 2.756 ETKDGv3 29
+GMX H6 2.760 -1.642 2.445 ETKDGv3 30
+GMX H7 1.578 -2.408 0.345 ETKDGv3 31
+GMX H8 -1.189 -3.038 0.265 ETKDGv3 32
+GMX H9 -1.221 -1.085 -1.996 ETKDGv3 33
+GMX H10 0.076 -3.620 -1.593 ETKDGv3 34
+GMX H11 0.717 -0.050 -1.441 ETKDGv3 35
+GMX H12 2.461 -1.055 -2.246 ETKDGv3 36
+GMX H13 -3.808 -2.961 -0.175 ETKDGv3 37
+GMX H14 -0.388 3.496 0.103 ETKDGv3 38
+GMX H15 -1.764 4.584 -0.302 ETKDGv3 39
+GMX H16 -0.756 1.035 0.344 ETKDGv3 40
+GMX OP3 5.117 1.145 -0.942 ETKDGv3 41
+#
